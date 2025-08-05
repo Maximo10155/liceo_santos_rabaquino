@@ -1,0 +1,196 @@
+<!-- PÁGINA PRINCIPAL DE Biología -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biología - Liceo Santos Rabaquino</title>
+    
+    <!-- Enlaces a CSS - NOTA: subir un nivel con ../ -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVEGACIÓN - Igual que la página principal -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <!-- Logo que regresa al inicio -->
+            <a class="navbar-brand" href="../index.html">
+                <strong>🏫 Liceo Santos Rabaquino</strong>
+            </a>
+            
+            <!-- Botón hamburguesa para móviles -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <!-- Menú de navegación -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">🏠 Inicio</a>
+                    </li>
+                    <!-- Página actual resaltada -->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../fisica/index.html">🔬 Física</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../matematica/index.html">📐 Matemática</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../quimica/index.html">⚗ Química</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">🧬 Biología</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="..\astronomia\index.html">🔭 Astronomía</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container mt-5">
+        <!-- Encabezado de la página -->
+        <div class="row text-center mb-4">
+            <div class="col-12">
+                <h1>🧬 Biología- Liceo Santos Rabaquino</h1>
+                <p class="lead">Selecciona tu nivel para acceder a los recursos</p>
+                <!-- Breadcrumb para navegación -->
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                        <li class="breadcrumb-item active">Biología</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+        
+        <!-- TARJETAS DE NIVELES -->
+        <div class="row">
+            <!-- NIVEL 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <!-- Icono grande del nivel -->
+                        <h2 class="text-primary">📚</h2>
+                        <h4 class="card-title text-primary">Nivel 1</h4>
+                        <h6 class="text-muted mb-3">Conceptos básicos</h6>
+                        
+                        <!-- Lista de temas del nivel -->
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-arrow-right text-primary me-2"></i>Origen de la vida y evolución</li>
+                            <li><i class="fas fa-arrow-right text-primary me-2"></i>Célula y biotecnología</li>
+                            <li><i class="fas fa-arrow-right text-primary me-2"></i>Biodiversidad y medio ambiente</li>
+                            <li><i class="fas fa-arrow-right text-primary me-2"></i>Genética y herencia</li>
+                        </ul>
+                        
+                        <!-- Botón para acceder al nivel -->
+                        <div class="d-grid">
+                            <a href="nivel1.html" class="btn btn-primary">
+                                <i class="fas fa-play me-2"></i>Ingresar a Nivel 1
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- NIVEL 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h2 class="text-success">📊</h2>
+                        <h4 class="card-title text-success">Nivel 2</h4>
+                        <h6 class="text-muted mb-3">Contenido intermedio</h6>
+                        
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-arrow-right text-success me-2"></i>Organización y funciones de los seres vivos</li>
+                            <li><i class="fas fa-arrow-right text-success me-2"></i>Diversidad biológica</li>
+                            <li><i class="fas fa-arrow-right text-success me-2"></i>Evolución y adaptación</li>
+                            <li><i class="fas fa-arrow-right text-success me-2"></i>Interacciones ecológicas</li>
+                        </ul>
+                        
+                        <div class="d-grid">
+                            <a href="nivel2.html" class="btn btn-success">
+                                <i class="fas fa-play me-2"></i>Ingresar a Nivel 2
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- NIVEL 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h2 class="text-warning">🚀</h2>
+                        <h4 class="card-title text-warning">Nivel 3</h4>
+                        <h6 class="text-muted mb-3">Temas avanzados</h6>
+                        
+                        <ul class="list-unstyled text-start">
+                            <li><i class="fas fa-arrow-right text-warning me-2"></i>Cuerpo Humano</li>
+                            <li><i class="fas fa-arrow-right text-warning me-2"></i>Salud y Enfermedad</li>
+                            <li><i class="fas fa-arrow-right text-warning me-2"></i>Reproducción y Sexualidad</li>
+                            <li><i class="fas fa-arrow-right text-warning me-2"></i>Bioética</li>
+                        </ul>
+                        
+                        <div class="d-grid">
+                            <a href="nivel3.html" class="btn btn-warning">
+                                <i class="fas fa-play me-2"></i>Ingresar a Nivel 3
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFORMACIÓN ADICIONAL -->
+        <div class="row mt-5">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">📋 Tipos de recursos</h5>
+                        <p class="card-text">En cada nivel encontrarás:</p>
+                        <ul>
+                            <li>🔬 Simuladores interactivos</li>
+                            <li>📝 Ejercicios de práctica</li>
+                            <li>📊 Exámenes modelo</li>
+                            <li>📚 Documentos teóricos</li>
+                            <li>🎥 Videos educativos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">🎯 Recomendaciones</h5>
+                        <p class="card-text">Para aprovechar mejor los recursos:</p>
+                        <ul>
+                            <li>Comienza siempre por el Nivel 1</li>
+                            <li>Revisa la teoría antes de los ejercicios</li>
+                            <li>Usa los simuladores para experimentar</li>
+                            <li>Practica con los exámenes modelo</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light text-center py-3 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 Liceo Santos Rabaquino - Biología</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS - NOTA: subir un nivel con ../ -->
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

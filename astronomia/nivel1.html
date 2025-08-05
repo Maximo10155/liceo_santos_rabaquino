@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astronomía Nivel 1 - Liceo Santos Rabaquino</title>
+    
+    <!-- CSS con rutas relativas correctas -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <strong>🏫 Liceo Santos Rabaquino</strong>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Breadcrumbs -->
+    <div class="container mt-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="../index.html">Inicio</a></li>
+                <li class="breadcrumb-item"><a href="index.html">Astronomía</a></li>
+                <li class="breadcrumb-item active">Nivel 1</li>
+            </ol>
+        </nav>
+    </div>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container-fluid mt-4">
+        <div class="row">
+            <!-- =====================================================
+                 SIDEBAR CON NAVEGACIÓN INTERNA
+                 ===================================================== -->
+            <div class="col-lg-3 col-md-4">
+                <div class="card sticky-top">
+                    <div class="card-header bg-primary text-white">
+                        <h5><i class="fas fa-list me-2"></i>Tipos de Recursos</h5>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#simuladores" class="list-group-item list-group-item-action">
+                            <i class="fas fa-microscope me-2"></i>🔬 Simuladores
+                        </a>
+                        <a href="#ejercicios" class="list-group-item list-group-item-action">
+                            <i class="fas fa-edit me-2"></i>📝 Ejercicios de Práctica
+                        </a>
+                        <a href="#examenes" class="list-group-item list-group-item-action">
+                            <i class="fas fa-clipboard-check me-2"></i>📊 Exámenes
+                        </a>
+                        <a href="#teoria" class="list-group-item list-group-item-action">
+                            <i class="fas fa-book me-2"></i>📚 Documentos Teóricos
+                        </a>
+                        <a href="#videos" class="list-group-item list-group-item-action">
+                            <i class="fas fa-play-circle me-2"></i>🎥 Videos Educativos
+                        </a>
+                        <a href="#imagenes" class="list-group-item list-group-item-action">
+                            <i class="fas fa-images me-2"></i>📸 Imágenes y Diagramas
+                        </a>
+                    </div>
+                    <div class="card-footer">
+                        <a href="index.html" class="btn btn-outline-primary btn-sm w-100">
+                            <i class="fas fa-arrow-left me-2"></i>Volver a Astronomía
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- =====================================================
+                 ÁREA DE CONTENIDO PRINCIPAL
+                 ===================================================== -->
+            <div class="col-lg-9 col-md-8">
+                <!-- Título principal del nivel -->
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h1><i class="fas fa-atom me-2"></i>Astronomía - Nivel 1</h1>
+                    <span class="badge bg-primary fs-6">Nivel Básico</span>
+                </div>
+                
+                <!-- =====================================================
+                     SECCIÓN: SIMULADORES INTERACTIVOS
+                     ===================================================== -->
+                <section id="simuladores" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-primary">
+                        <i class="fas fa-microscope me-2"></i>Simuladores Interactivos
+                    </h3>
+                    <p class="text-muted mb-4">Experimenta con simulaciones virtuales para entender mejor los conceptos</p>
+                    
+                    <div class="row">
+                        <!-- SIMULADOR PUBLICADO - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Movimiento Rectilíneo Uniforme</h5>
+                                    <p class="card-text">Simulador de PhET para entender velocidad constante y gráficas de posición</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">Cinemática</span>
+                                        <span class="badge bg-info">Interactivo</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: Marzo 224
+                                        👤 Por: Prof. Solomeo Paredes
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-primary btn-sm" target="_blank">
+                                            <i class="fas fa-external-link-alt me-1"></i>Acceder
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-copy me-1"></i>Copiar enlace
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- SIMULADOR COMENTADO - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">TÍTULO DEL NUEVO SIMULADOR</h5>
+                                    <p class="card-text">DESCRIPCIÓN DE QUÉ HACE EL SIMULADOR</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">TEMA (ej: Fuerzas)</span>
+                                        <span class="badge bg-info">Interactivo</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: FECHA
+                                        👤 Por: NOMBRE_PROFESOR
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="ENLACE_AL_SIMULADOR" 
+                                           class="btn btn-primary btn-sm" target="_blank">
+                                            <i class="fas fa-external-link-alt me-1"></i>Acceder
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-copy me-1"></i>Copiar enlace
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SECCIÓN: EJERCICIOS DE PRÁCTICA
+                     ===================================================== -->
+                <section id="ejercicios" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-success">
+                        <i class="fas fa-edit me-2"></i>Ejercicios de Práctica
+                    </h3>
+                    <p class="text-muted mb-4">Problemas resueltos paso a paso para practicar los conceptos</p>
+                    
+                    <div class="row">
+                        <!-- EJERCICIO PUBLICADO - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Problemas de MRU</h5>
+                                    <p class="card-text">20 ejercicios resueltos de movimiento rectilíneo uniforme con explicaciones detalladas</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">Cinemática</span>
+                                        <span class="badge bg-success">PDF</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: Abril 2034
+                                        👤 Por: Prof. Armando Esteban Quito
+                                        📄 15 páginas
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-success btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar PDF
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Vista previa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- EJERCICIO COMENTADO - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">TÍTULO DEL EJERCICIO</h5>
+                                    <p class="card-text">DESCRIPCIÓN DEL CONTENIDO Y CANTIDAD DE PROBLEMAS</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">TEMA (ej: Fuerzas)</span>
+                                        <span class="badge bg-success">PDF</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: FECHA
+                                        👤 Por: NOMBRE_PROFESOR
+                                        📄 X páginas
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="RUTA_AL_ARCHIVO.pdf" 
+                                           class="btn btn-success btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar PDF
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Vista previa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SECCIÓN: EXÁMENES
+                     ===================================================== -->
+                <section id="examenes" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-warning">
+                        <i class="fas fa-clipboard-check me-2"></i>Exámenes
+                    </h3>
+                    <p class="text-muted mb-4">Evaluaciones modelo para prepararte y autoevaluarte</p>
+                    
+                    <div class="row">
+                        <!-- EXAMEN PUBLICADO - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100 border-warning">
+                                <div class="card-body">
+                                    <h5 class="card-title">Examen Parcial 1</h5>
+                                    <p class="card-text">Evaluación sobre cinemática y fuerzas básicas con 20 preguntas</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-warning text-dark">Parcial</span>
+                                        <span class="badge bg-secondary">90 min</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Modelo 2024
+                                        ⭐ Dificultad: Media
+                                        📋 20 preguntas
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-warning btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Respuestas
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- EXAMEN COMENTADO - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100 border-warning">
+                                <div class="card-body">
+                                    <h5 class="card-title">NOMBRE DEL EXAMEN</h5>
+                                    <p class="card-text">DESCRIPCIÓN DEL CONTENIDO Y DURACIÓN</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-warning text-dark">TIPO (Parcial/Final)</span>
+                                        <span class="badge bg-secondary">TIEMPO (ej: 90 min)</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Modelo AÑO
+                                        ⭐ Dificultad: NIVEL
+                                        📋 X preguntas
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="RUTA_AL_EXAMEN.pdf" 
+                                           class="btn btn-warning btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Respuestas
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SECCIÓN: DOCUMENTOS TEÓRICOS
+                     ===================================================== -->
+                <section id="teoria" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-info">
+                        <i class="fas fa-book me-2"></i>Documentos Teóricos
+                    </h3>
+                    <p class="text-muted mb-4">Material de estudio y referencia teórica</p>
+                    
+                    <div class="row">
+                        <!-- DOCUMENTO PUBLICADO - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Manual de Cinemática</h5>
+                                    <p class="card-text">Teoría completa sobre movimiento, velocidad y aceleración con ejemplos</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-info">Teoría</span>
+                                        <span class="badge bg-secondary">25 páginas</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: Febrero 2024
+                                        👤 Por: Departamento de profesores de Astronomía
+                                        📖 Este examen no lo salvó nadie
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-info btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Vista previa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- DOCUMENTO COMENTADO - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">TÍTULO DEL DOCUMENTO</h5>
+                                    <p class="card-text">DESCRIPCIÓN DEL CONTENIDO TEÓRICO</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-info">Teoría</span>
+                                        <span class="badge bg-secondary">X páginas</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Actualizado: FECHA
+                                        👤 Por: AUTOR
+                                        📖 Nivel: BÁSICO/MEDIO/AVANZADO
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="RUTA_AL_DOCUMENTO.pdf" 
+                                           class="btn btn-info btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Vista previa
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SECCIÓN: VIDEOS EDUCATIVOS
+                     ===================================================== -->
+                <section id="videos" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-danger">
+                        <i class="fas fa-play-circle me-2"></i>Videos Educativos
+                    </h3>
+                    <p class="text-muted mb-4">Explicaciones visuales y demostraciones en video</p>
+                    
+                    <div class="row">
+                        <!-- VIDEO PUBLICADO - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Introducción a la Cinemática</h5>
+                                    <p class="card-text">Video explicativo sobre conceptos básicos de movimiento y posición</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-danger">Video</span>
+                                        <span class="badge bg-secondary">15 min</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Publicado: Enero 2024
+                                        👤 Canal: Astronomía fácilota
+                                        ⏱ Duración: 15:30
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-danger btn-sm" target="_blank">
+                                            <i class="fas fa-play me-1"></i>Ver Video
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-copy me-1"></i>Copiar enlace
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- VIDEO COMENTADO - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">TÍTULO DEL VIDEO</h5>
+                                    <p class="card-text">DESCRIPCIÓN DEL CONTENIDO DEL VIDEO</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-danger">Video</span>
+                                        <span class="badge bg-secondary">X min</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Publicado: FECHA
+                                        👤 Canal: NOMBRE_CANAL
+                                        ⏱ Duración: MM:SS
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="ENLACE_DE_YOUTUBE" 
+                                           class="btn btn-danger btn-sm" target="_blank">
+                                            <i class="fas fa-play me-1"></i>Ver Video
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-copy me-1"></i>Copiar enlace
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+
+                <!-- =====================================================
+                     SECCIÓN: IMÁGENES Y DIAGRAMAS
+                     ===================================================== -->
+                <section id="imagenes" class="mb-5">
+                    <h3 class="border-bottom pb-2 text-secondary">
+                        <i class="fas fa-images me-2"></i>Imágenes y Diagramas
+                    </h3>
+                    <p class="text-muted mb-4">Gráficos, diagramas y material visual de apoyo</p>
+                    
+                    <div class="row">
+                        <!-- IMAGEN PUBLICADA - Ejemplo funcionando -->
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gráficas de MRU</h5>
+                                    <p class="card-text">Colección de gráficas posición-tiempo y velocidad-tiempo para movimiento uniforme</p>
+                                    
+                                    <!-- Etiquetas descriptivas -->
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">Gráficas</span>
+                                        <span class="badge bg-info">PNG/JPG</span>
+                                    </div>
+                                    
+                                    <!-- Información adicional -->
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Creado: Marzo 2020
+                                        👤 Por: Prof. Tomás Orin De La Fuente
+                                        🖼 10 imágenes
+                                    </small>
+                                    
+                                    <!-- Botones de acción -->
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="https://phet.colorado.edu/es/simulations/moving-man" 
+                                           class="btn btn-secondary btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar ZIP
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Ver galería
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- IMAGEN COMENTADA - Plantilla para agregar más -->
+                        <!--
+                        <div class="col-lg-6 col-xl-4 mb-3">
+                            <div class="card shadow-sm h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">TÍTULO DE LA IMAGEN/DIAGRAMA</h5>
+                                    <p class="card-text">DESCRIPCIÓN DEL CONTENIDO VISUAL</p>
+                                    
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary">TIPO (Diagrama/Foto/Gráfica)</span>
+                                        <span class="badge bg-info">FORMATO (PNG/JPG/PDF)</span>
+                                    </div>
+                                    
+                                    <small class="text-muted d-block mb-2">
+                                        📅 Creado: FECHA
+                                        👤 Por: AUTOR
+                                        🖼 X imágenes
+                                    </small>
+                                    
+                                    <div class="d-grid gap-2 d-md-flex">
+                                        <a href="RUTA_A_IMAGEN_O_ZIP" 
+                                           class="btn btn-secondary btn-sm">
+                                            <i class="fas fa-download me-1"></i>Descargar
+                                        </a>
+                                        <button class="btn btn-outline-secondary btn-sm">
+                                            <i class="fas fa-eye me-1"></i>Ver galería
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        -->
+                    </div>
+                </section>
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
